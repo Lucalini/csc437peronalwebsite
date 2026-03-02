@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Luca Verweyen - Home</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;600;700&display=swap"
+            rel="stylesheet"
+        />
+
+        <link rel="stylesheet" href="tokens.css" />
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <a class="skip-link" href="#main-content">Skip to main content</a>
+
+        <!-- Header is created by header.mjs -->
+
+        <main id="main-content" class="container">
+            <figure>
+                <img
+                    class="profile"
+                    src="20250720_124523_Original.JPG"
+                    alt="Photo of Luca Verweyen"
+                    width="320"
+                />
+                <figcaption>Photo of me.</figcaption>
+            </figure>
+
+            <section aria-labelledby="about-heading">
+                <h2 id="about-heading">About me</h2>
+                <p>
+                    I'm a <b>4th year Computer Science</b> major at Cal Poly.
+                    I'm currently an intern at <i>NASA</i>.
+                </p>
+            </section>
+
+            <section aria-labelledby="interests-heading">
+                <h2 id="interests-heading">What I'm into</h2>
+                <ul>
+                    <li>Surfing</li>
+                    <li>Hiking</li>
+                    <li>Building web apps</li>
+                </ul>
+            </section>
+
+            <section aria-labelledby="info-heading">
+                <h2 id="info-heading">Info</h2>
+                <dl class="contact-info">
+                    <dt>School</dt>
+                    <dd>Cal Poly</dd>
+                    <dt>Major</dt>
+                    <dd>Computer Science</dd>
+                    <dt>Current role</dt>
+                    <dd>NASA intern</dd>
+                </dl>
+            </section>
+
+            <section aria-labelledby="contact-heading">
+                <h2 id="contact-heading">Get in touch</h2>
+                <form id="contact-form" class="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="email">Email address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            autocomplete="email"
+                        />
+                    </div>
+
+                    <fieldset>
+                        <legend>What best describes you?</legend>
+                        <div class="checkbox-group">
+                            <label>
+                                <input
+                                    type="checkbox"
+                                    name="role"
+                                    value="employer"
+                                />
+                                Employer
+                            </label>
+                            <label>
+                                <input
+                                    type="checkbox"
+                                    name="role"
+                                    value="peer"
+                                />
+                                Peer
+                            </label>
+                            <label>
+                                <input
+                                    type="checkbox"
+                                    name="role"
+                                    value="other"
+                                />
+                                Other
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-group">
+                        <label for="message">Message (optional)</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="4"
+                        ></textarea>
+                    </div>
+
+                    <input type="submit" value="Send message" />
+                </form>
+            </section>
+
+            <footer class="site-footer">
+                <p>
+                    Explore my work on the
+                    <a href="projects.html">Projects</a> page.
+                </p>
+            </footer>
+        </main>
+
+        <script type="module" src="header.mjs"></script>
+        <script type="module" src="contactForm.mjs"></script>
+    </body>
+</html>
